@@ -112,24 +112,18 @@ footer{margin-top:40px;font-size:13px;color:var(--muted);line-height:1.7;border-
 <header>
   <p class="kicker">CAREER TRANSITION · JOB THREAD</p>
   <h1>모아둔 채용 공고,<br>한곳에서 봅니다</h1>
-  <p class="lede">CEO 스태프 · 사업전략/기획 · 콘텐츠 커머스 · 디지털 채널 타깃으로 수집한 공고입니다.
-  미용·건기식 기업은 제외했고, 핏이 강한 순으로 정렬해 뒀습니다.</p>
+  <p class="lede">플랫폼 · 콘텐츠 · 커머스 · 사업전략 채용 공고</p>
   <div class="stats">
     <div class="stat"><b id="st-total">–</b><span>수집 공고</span></div>
     <div class="stat"><b id="st-urgent">–</b><span>7일 내 마감</span></div>
     <div class="stat"><b id="st-regular">–</b><span>정규직</span></div>
-    <div class="stat"><b id="st-top">–</b><span>핏 최상 (★5)</span></div>
   </div>
-  <p class="snapshot">기준일 <b>2026-12-13</b> 스캔 스냅샷입니다. 12/13 일일 스캔 신규 6건과 검증에서 누락됐던 5건을 포함해 총 58건입니다.
-  <b>2026-12-13 미러 공고 공식 검증 반영</b> — 공식 확인 7건은 공식 링크로 교체했고, 마감 추정 9건은 근거와 함께 표시했습니다.
-  ‘공식 미확인’으로 표시된 공고는 지원 전에 각사 공식 채용 페이지에서 유효성과 마감일을 다시 확인하세요.<br>
-  카카오페이 그로스 마케터-대출: 공식 미확인 — 본문은 상시 영입이나 12/13 마감 표기 존재 (마감 표기 충돌).
-  경력 요건은 인하우스 그로스 마케팅 5년+입니다.</p>
+  <p class="snapshot">마지막 업데이트 2026.12.13 · 한국시간(KST)</p>
 </header>
 
 <section>
-  <h2>먼저 볼 다섯 개</h2>
-  <p class="sub">JD 핏 분석과 스캔 순위를 합친 우선순위입니다.</p>
+  <h2>마감 임박 · 최근 마감</h2>
+  
   <div class="picks" id="picks"></div>
 </section>
 
@@ -141,7 +135,7 @@ footer{margin-top:40px;font-size:13px;color:var(--muted);line-height:1.7;border-
       <button class="chip" data-f="all" aria-pressed="true">전체</button>
       <button class="chip" data-f="platform" aria-pressed="false">플랫폼</button>
       <button class="chip" data-f="finance" aria-pressed="false">금융·핀테크</button>
-      <button class="chip" data-f="insurance" aria-pressed="false">보험</button>
+
       <button class="chip" data-f="sfoc" aria-pressed="false">기후솔루션</button>
       <button class="chip" data-f="urgent" aria-pressed="false">마감 임박 (7일)</button>
       <button class="chip" data-f="regular" aria-pressed="false">정규직만</button>
@@ -149,7 +143,7 @@ footer{margin-top:40px;font-size:13px;color:var(--muted);line-height:1.7;border-
     <div class="searchrow">
       <input id="q" type="search" placeholder="회사나 직무로 검색 (예: 핀다, CRM, 전략)" aria-label="공고 검색">
       <select id="sort" aria-label="정렬">
-        <option value="fit">핏 순</option>
+        <option value="recent">최근 확인순</option>
         <option value="deadline">마감 순</option>
       </select>
     </div>
@@ -158,369 +152,53 @@ footer{margin-top:40px;font-size:13px;color:var(--muted);line-height:1.7;border-
   <div class="jobs" id="jobs"></div>
 </section>
 
-<section>
-  <h2>재공고 주시 &amp; 수집처</h2>
-  <p class="sub">지금은 닫혔지만 다시 열릴 가능성이 높은 곳과, 공고를 모으는 출처입니다.</p>
-  <div class="two">
-    <div class="box">
-      <h3>재공고 주시 리스트 (보험권 우선순위)</h3>
-      <ol>
-        <li><b>롯데손보</b> — 퍼포먼스마케팅·디지털보험 기획·경영기획 묶음 공고 반복 패턴, 재공고 확률 최상</li>
-        <li><b>삼성화재</b> — 일반보험 신사업 기획 (11/23 마감), 마감 건 중 핏 1위</li>
-        <li><b>한화손보</b> — 2027-01 경력 배치 (콘텐츠·상품 마케팅·신사업 기획)</li>
-        <li><b>KB손보</b> — AI디지털혁신·다이렉트마케팅, 2027 상반기 주시</li>
-        <li><b>교보생명</b> — FY2027 상반기 경력 묶음에서 디지털 마케팅전략 재등장 여부</li>
-        <li><b>신한라이프</b> — DX기획팀 다음 경력 공고 (AI전략기획·디지털 신사업)</li>
-        <li><b>삼성생명</b> — 다음 경력 묶음에 경영지원·플랫폼 기획 포함 여부</li>
-        <li><b>흥국화재</b> — 2027 상반기 마케팅/기획관리 배치 (보험업권 경력 7년+ 요건이 장벽)</li>
-      </ol>
-    </div>
-    <div class="box">
-      <h3>수집처</h3>
-      <ul>
-        <li><b>피크</b> — 광고·마케팅 커리어 플랫폼, <a href="https://pikk.co.kr" target="_blank" rel="noopener">pikk.co.kr</a> 채용 게시판 (12/11 추가)</li>
-        <li><b>SFOC</b> — <a href="https://job-boards.anz.greenhouse.io/forourclimate" target="_blank" rel="noopener">Greenhouse 보드</a> (기후솔루션만, 타 기후 조직 확장 없음)</li>
-        <li><b>플랫폼 기업</b> — Meta·TikTok·Google·Amazon 공식 채용 페이지 + 미러</li>
-        <li><b>국내 대기업·금융·보험</b> — 공식 채용 페이지 우선, 미러는 공식 미확인으로 표시</li>
-      </ul>
-      <h3 style="margin-top:20px">이미 결정한 것</h3>
-      <ul>
-        <li>GS리테일 플랫폼SU — NOGO (10-13)</li>
-        <li>한화생명 GA운영전략·글로벌인재 — NOGO (10-15)</li>
-        <li>토스플레이스 Enterprise Marketing Manager — 패스 (10-24)</li>
-        <li>Amazon Ads Country Manager — 채용 완료로 마감, 지원 불가</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<footer>
-  2026-12-13 스캔 기준 스냅샷이며, 2026-12-13 미러 공고 공식 검증 결과를 반영했습니다. 상시채용·채용 시 마감 공고도 미러에 남아 있을 뿐 이미 닫혔을 수 있으니,
-  지원 전 공식 페이지 확인이 필요합니다. 새 스캔이 돌면 이 페이지를 갱신합니다.
-</footer>
+<footer>지원 전 공식 공고에서 접수 상태를 확인하세요.</footer>
 </div>
-
 <script>
-var JOBS=[
-/* 플랫폼 */
-{c:"platform",co:"TikTok",t:"Creator Growth & Operations Manager, TikTok Commerce",d:null,dl:"상시 (12/9 링크 확인)",type:"정규직 추정",fit:5,src:"미러",loc:"서울 온사이트",
- desc:"크리에이터 영입·육성, 이커머스/콘텐츠/크리에이터 운영 3년+. 인플루언서·커뮤니티 마케팅과 TikTok Shop 운영 경험이 그대로 맞는, 플랫폼 중 핏 최강.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요.",
- url:"https://www.themuse.com/jobs/tiktok/creator-growth-and-operations-manager-tiktok-commerce"},
-{c:"platform",co:"TikTok Shop",t:"K-Beauty Brand Acquisition & Operations Manager (European Market)",d:null,dl:"마감 미표기",type:"정규직 추정",fit:5,src:"공식",loc:"서울",
- desc:"K-뷰티 브랜드 유럽 틱톡샵 입점·운영, 셀러 영입/BD 3년+, K-뷰티 네트워크 필수. Qoo10·쇼피·아마존 크로스보더 경험이 강점. 영어 요구 없음.",
- url:"https://lifeattiktok.com/search/7696841001195882757"},
-{c:"platform",co:"Meta",t:"Agency Partner, Korea",d:"2027-01-03",dl:"2027-01-03 마감",type:"정규직 추정",fit:4,src:"미러",loc:"서울",
- desc:"디지털 마케팅/에이전시 3년+. JD 핏 분석 3위.",
- caution:"미러 출처, 공식 미확인 — 마감일 2027-01-03 (미러 날짜 형식 오독 정정). 공식 Meta Careers에서 재확인 필요.",
- url:"https://kr.findjob24h.com/en/agency-partner-korea-job287884"},
-{c:"platform",co:"Meta",t:"Industry Manager, Global Business Group Korea",d:null,dl:"미러 게시 2025-10-03",type:"정규직 추정",fit:3,src:"미러",loc:"서울",closed:true,
- desc:"이커머스/D2C/CPG·리테일 수익화 전략 총괄, Country Director 직속. 핏은 강하나 경력 10년+ 하한.",
- caution:"마감 추정 — 미러 게시 2025-10-03 이후 최신 게시 없음.",
- url:"https://jobs.accel.com/companies/facebook-2-07d2eb1b-d3ad-4084-93df-74a124ac9233/jobs/59895019-industry-manager-for-global-business-group-korea"},
-{c:"platform",co:"Google",t:"Strategic Partnerships Manager, YouTube Product Partnerships",d:null,dl:"공식 링크 리다이렉트",type:"정규직",fit:3,src:"공식",loc:"서울",closed:true,
- desc:"BD/파트너십/컨설팅 7년+, 유튜브 한국 성장. 경력 하한이 관건.",
- caution:"마감 추정 — 공식 링크가 Jobs search로 리다이렉트됨.",
- url:"https://www.google.com/about/careers/applications/jobs/results/100844689166344902-strategic-partnerships-manager-youtube-product-partnerships-english-korean"},
-{c:"platform",co:"Google",t:"Strategic Partnerships Manager, Sellside Monetization",d:null,dl:"상시",type:"기간제 계약직",fit:3,src:"공식",loc:"서울",
- desc:"네이버·SKT·삼성 퍼블리셔 광고 수익화, 4년+. 핏은 좋으나 기간제(Fixed-Term) 리스크.",
- caution:"기간제 계약직 — 정규직 전환 여부 확인 필요.",
- url:"https://www.google.com/about/careers/applications/jobs/results/125177182942044870-strategic-partnerships-manager-sellside-monetization-fixedterm-contract-english-and-korean"},
-{c:"platform",co:"Google",t:"Strategic Partnerships Development Manager, Knowledge and Information",d:null,dl:"공식 링크 리다이렉트",type:"정규직",fit:2,src:"공식",loc:"서울",closed:true,
- desc:"구글 지도 한국 론칭팀, 7년+.",
- caution:"마감 추정 — 공식 링크가 Jobs search로 리다이렉트됨.",
- url:"https://www.google.com/about/careers/applications/jobs/results/89782215990223558-strategic-partnerships-development-manager"},
-{c:"platform",co:"Meta",t:"Strategic Account Manager, Korea (Reality Labs)",d:null,dl:"2026-07-09 종료 기록",type:"정규직 추정",fit:2,src:"미러",loc:"서울",closed:true,
- desc:"VR·AI 웨어러블 리테일 전략.",
- caution:"마감 추정 — 2026-07-09 종료 기록.",
- url:"https://jobs.accel.com/companies/facebook-2-07d2eb1b-d3ad-4084-93df-74a124ac9233/jobs/81106476-south-korea-strategic-account-manager"},
-/* SFOC */
-{c:"sfoc",co:"기후솔루션 (SFOC)",t:"Korea Communications (Digital Marketing)",d:null,dl:"마감일 미기재",type:"계약직 1년 → 연장 → 정규직 전환 검토",fit:5,src:"공식",loc:"서울 추정",
- desc:"브랜드 커뮤니케이션·디지털 캠페인 주도, 소셜 채널 운영, 온라인 광고 운영. Meta/Google Ads 직접 운영 우대 — 현업 실무 핏 최강.",
- caution:"1년 계약직 시작, 연봉 미기재 (비영리라 기업 대비 낮을 가능성).",
- url:"https://job-boards.anz.greenhouse.io/forourclimate/jobs/4004599201"},
-{c:"sfoc",co:"기후솔루션 (SFOC)",t:"Strategy Team",d:null,dl:"마감일 미기재",type:"계약직 1년 → 연장 → 정규직 전환 검토",fit:4,src:"공식",loc:"서울 추정",
- desc:"전사 캠페인 전략·중장기 방향 기획, 목표·KPI 관리, MEL 성과 모니터링. 사업전략·기획 타깃과 가장 맞는 자리. 한국어 원어민 수준 + 영어 업무 가능, 경력 18개월+.",
- caution:"‘fast-paced 환경·멀티태스킹’ 명시. 연봉 미기재.",
- url:"https://job-boards.anz.greenhouse.io/forourclimate/jobs/4004614201"},
-/* 금융 */
-{c:"finance",co:"핀다",t:"Growth 마케터",d:"2026-12-24",dl:"12/24 (수) 23:59 마감",type:"정규직",fit:5,src:"미러",loc:"서울 강남 테헤란로 518",
- desc:"CRM 채널 총괄·리텐션 전략, Meta·Google·Kakao DA/SA 직접 운영, 퍼널 분석·CRM 자동화 기획. 퍼포먼스 마케팅 + CRM 경력과 거의 그대로 겹침. 시차 출퇴근·재택 운영, 워케이션·예비부모 휴가 등 워라밸 문구 최충실.",
- caution:"공식 미확인 — 미러 간 마감일 엇갈림 (사람인 12/24 vs 직행 구버전 12/2), 공식 페이지에서 마감일 재확인.",
- url:"https://www.wanted.co.kr/wd/310443"},
-{c:"finance",co:"토스뱅크",t:"Strategy Development Manager",d:null,dl:"상시채용",type:"정규직",fit:5,src:"미러",loc:"서울 강남 테헤란로 131",
- desc:"전사 경영계획·중장기 방향 설계, 도메인 리더 의사결정 지원 (mini-CSO), OKR 수립·추적. CEO 스태프·사업전략 타깃과 정확히 일치.",
- caution:"공식 미확인 — 공식 페이지 개별 게시 미확인. 컨설팅·금융권 전략 경력 선호 문구 — 비금융권 창업 경력 어필 방식이 관건.",
- url:"https://www.wanted.co.kr/wd/363117"},
-{c:"finance",co:"핀다",t:"브랜드 마케터",d:null,dl:"상시채용",type:"정규직",fit:4,src:"공식",loc:"서울 강남 테헤란로 518",
- desc:"브랜드 전략·신규 제품 내러티브, 런칭 브랜딩 주도, Owned/Earned 채널·콘텐츠 기획 리딩. 제품·브랜드 관리 + 콘텐츠 커머스 경험과 맞음. 경력 5년+.",
- url:"https://finda.career.greetinghr.com/o/194938"},
-{c:"finance",co:"뱅크샐러드",t:"시니어 마케터 (Senior Marketer)",d:null,dl:"상시채용",type:"정규직 (미러 기준)",fit:4,src:"미러",loc:"서울 마포",
- desc:"보험·대출·카드 도메인에서 유저 니즈 정의 → 데이터 검증 → 성장 엔진 설계 → 팀 리딩. 사업·마케팅 총괄 경험과 가장 가까운 핀테크 공고. 경력 5년+.",
- caution:"공식 미확인 — 공식 목록에는 존재, 상세 미확인.",
- url:"https://www.wanted.co.kr/wd/396860"},
-{c:"finance",co:"토스",t:"Strategy Manager (Ads)",d:null,dl:"채용 시 마감",type:"정규직",fit:4,src:"공식",loc:"서울",
- desc:"토스 광고 비즈니스 전략 수립·신규 광고 상품 기획·수익화 모델 고도화. 경력 4년+, 유연근무·재택.",
- url:"https://toss.im/career/job-detail?job_id=8204580003&sub_position_id=8204580003&company=%ED%86%A0%EC%8A%A4&job_category=business-sales"},
-{c:"finance",co:"카카오페이",t:"사업 기획 및 제휴 담당자 — 페이카드/내 카드 머니 연결",d:null,dl:"채용 시 마감",type:"정규직",fit:4,src:"미러",loc:"판교 추정",
- desc:"사업 전략 수립·카드사/금융사 확대, 상품 기획·운영, 제휴 구조 설계, SQL 데이터 분석. 경력 3~7년.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요.",
- url:null},
-{c:"finance",co:"라이나생명",t:"경영 전략 기획 담당자 (대리~차장급)",d:null,dl:"반복 회차 마감 기록",type:"정규직",fit:5,src:"미러",loc:"서울 종로 라이나타워",closed:true,
- desc:"전사 비즈니스 전략 수립·추진, 신사업 기획·실행 리딩, 경영진 수명업무 지원. CEO 스태프·사업전략 타깃과 가장 직접 일치. 경영기획·전략 또는 컨설팅 3년+ 필수.",
- caution:"마감 추정 — 반복 회차 마감 기록, stale 미러로 추정.",
- url:"https://m.catch.co.kr/controls/recruitDetail/440604",cat2:"insurance"},
-{c:"finance",co:"애드커넥스 (현대해상 계열)",t:"퍼포먼스마케팅 경력직",d:"2026-12-20",dl:"12/20 (일) 마감",type:"정규직",fit:3,src:"미러",loc:"서울 영등포",
- desc:"마케팅기획·디지털마케팅·SNS마케팅, 경력 1~7년 사원~대리. 본업과 정확히 일치하나 직급이 낮음. 현대해상 본사가 아닌 계열 별도 법인.",
- caution:"공식 미확인 — 개별 공고 URL 미확보, 지원 전 원문 확인.",
- url:null},
-{c:"finance",co:"케이뱅크",t:"마케팅 배너 기획 및 CRM 운영자 (AX팀)",d:"2026-12-13",dl:"12/13 (일) 23:59 마감",type:"계약직 (최대 2년)",fit:4,src:"공식",loc:"서울 중구 을지트윈타워",
- desc:"CRM/개인화 캠페인 운영, 콘텐츠 기획·CTR 개선, 고객 세그먼테이션. CRM·리텐션 경력과 가장 직접 맞음. SQL 또는 통계·AI 활용 경험 요구.",
- url:"https://kbank.recruiter.co.kr/career/jobs/135650"},
-{c:"finance",co:"네이버페이",t:"이벤트/마케팅 운영 담당자",d:"2026-12-15",dl:"12/15 (화) 23:59 마감",type:"계약직 1년",fit:3,src:"미러",loc:"성남 정자 (네이버 1784)",
- desc:"Npay 월렛 온·오프라인 이벤트 기획·운영, 배너·앱 알림·SNS 마케팅. 재택 가능·탄력근무. 다만 계약직 1년, 정규직 전환 언급 없음.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요.",
- url:"http://m.saramin.co.kr/job-search/view?rec_idx=55710433"},
-{c:"finance",co:"한국투자증권",t:"MTS 서비스 기획·운영 경력직",d:"2026-12-17",dl:"12/17 (목) 마감",type:"연봉계약직",fit:3,src:"공식 (KOFIA)",loc:"여의도 본사",
- desc:"MTS·온라인 채널 서비스 기획·운영, 데이터 분석 기반 개선. Web/App 기획·운영 5~10년. 크로스보더 플랫폼 운영 경험과 맞닿음.",
- url:"https://www.kofia.or.kr/brd/m_96/view.do?seq=43404"},
-{c:"finance",co:"토스뱅크",t:"Corporate Strategy Manager (경영 기획)",d:null,dl:"미러 마감 표시",type:"정규직",fit:4,src:"미러",loc:"서울 강남",closed:true,
- desc:"전사 KPI 정의·개선, 사업부 성과 setting·전략 설계 지원, 경영진 의사결정 지원. Corporate Initiatives Team 소속.",
- caution:"마감 추정 — 미러에 마감으로 표시됨.",
- url:"https://www.wanted.co.kr/wd/326503"},
-{c:"finance",co:"토스인컴",t:"Strategy Manager (Business)",d:null,dl:"채용 시 마감",type:"정규직",fit:3,src:"공식",loc:"서울",
- desc:"토스인컴 신사업 전략. 전략 경력 7년 이상 요구.",
- url:"https://toss.im/career/job-detail?job_id=6518979003&sub_position_id=6518979003&company=%ED%86%A0%EC%8A%A4%EC%9D%B8%EC%BB%B4&job_category=business-sales"},
-{c:"finance",co:"토스",t:"Brand Manager (Marketing)",d:null,dl:"채용 시 마감",type:"정규직",fit:3,src:"공식",loc:"서울",
- desc:"브랜드 캠페인·콘텐츠·오프라인 이벤트 전 과정 기획·실행. 자격: 소셜 채널 기획·운영 경력 3년 이상 7년 미만.",
- url:"https://toss.im/career/job-detail?job_id=7893682003"},
-{c:"finance",co:"뱅크샐러드",t:"제휴 마케터 (Partnership Marketer)",d:null,dl:"상시채용",type:"고용형태 미확인",fit:3,src:"공식 목록",loc:"서울 마포",
- desc:"제휴 채널을 전략적 파트너십 관점에서 설계·확장. 크로스보더 제휴·인플루언서 파트너십 경험과 맞닿음. 상세 JD 미확보라 핏 판단은 잠정적.",
- caution:"공식 미확인 — 공식 목록에는 존재, 상세 미확인.",
- url:"https://corp.banksalad.com/jobs/"},
-{c:"finance",co:"NH투자증권",t:"디지털사업부 디지털마케팅전략",d:null,dl:"캐치 마감 표기",type:"연봉계약직",fit:4,src:"미러",loc:"여의도 파크원",closed:true,
- desc:"퍼포먼스 마케팅 + 유입 고객 활성화·리텐션. 문구상 프로필과 가장 정확히 일치하는 자리.",
- caution:"마감 추정 — 캐치에 마감으로 표기됨.",
- url:"https://www.catch.co.kr/NCS/RecruitInfoDetails/548010"},
-{c:"finance",co:"카카오뱅크",t:"광고 세일즈 운영 담당자 (광고제휴솔루션팀)",d:"2026-12-17",dl:"12/17 (목) 23:59 마감",type:"계약직 1년 (최대 2년)",fit:2,src:"미러",loc:"판교오피스",
- desc:"광고주 커뮤니케이션, 광고 비즈니스 운영, 세일즈 파이프라인 관리. 세일즈 비중이 높아 전략·기획 핏은 중간.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요.",
- url:"https://recruit.kakaobank.com"},
-{c:"finance",co:"카카오뱅크",t:"제휴 상품 및 서비스 운영 담당자",d:"2026-12-15",dl:"12/15 (화) 마감",type:"계약직",fit:2,src:"미러",loc:"판교오피스",
- desc:"제휴 상품·서비스 운영. 플랫폼 제휴·운영 경험과 맞으나 운영 성격이 강함.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요.",
- url:"https://recruit.kakaobank.com"},
-{c:"finance",co:"하나카드",t:"하나금융그룹 상품 및 서비스 마케팅",d:"2026-12-13",dl:"12/13 (일) 마감",type:"계약직",fit:2,src:"미러",loc:"인천 청라 하나드림타운",
- desc:"그룹 상품·서비스 마케팅 기획. 계약직 + 청라 근무, 상세 JD는 미러에만 있음.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요.",
- url:"https://www.jobkorea.co.kr/Recruit/GI_Read/50491217"},
-{c:"finance",co:"케이뱅크",t:"가상자산사업자(VASP) 제휴 담당자",d:"2026-12-13",dl:"12/13 (일) 23:59 마감",type:"정규직",fit:2,src:"공식",loc:"서울 중구",
- desc:"가상자산사업자 원화 입출금 서비스 제휴 계약·정산, 경력 3년+. 정규직이나 가상자산·수신 전문성 중심.",
- url:"https://kbank.recruiter.co.kr/career/jobs/135652"},
-{c:"finance",co:"NH농협은행",t:"카드마케팅2팀 CRM 전문계약직",d:"2026-12-13",dl:"12/13 (일) 23:59 마감",type:"계약직 1년",fit:2,src:"미러",loc:"서울 종로 NH농협타워",
- desc:"신용/체크회원 CRM 마케팅 전략·세분화·개인화 MMS. 직무 내용은 잘 맞으나 자격요건 장벽이 큼.",
- caution:"공식 미확인 — 미러 출처. 금융회사 경력 3년+ (마케팅 포함) + 최근 2년 연평균소득 7,653만원 이상 요구 — 비금융권 경력으로는 충족 어려움.",
- url:"https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55666827"},
-{c:"finance",co:"신한은행",t:"음식주문중개 플랫폼(땡겨요) 가맹점 영업관리",d:"2026-12-21",dl:"12/21 마감",type:"계약직",fit:1,src:"미러",loc:"서울 중구",
- desc:"경계선 건. 플랫폼 경험은 맞으나 영업관리 중심이라 전략·마케팅 핏 약함. 참고로 땡겨요 마케팅·제휴 공고는 10/21 마감 — 재공고 시 주목.",
- url:"https://m.jobkorea.co.kr/company/1443426/recruit"},
-{c:"finance",co:"뱅크샐러드",t:"Contents Marketer (머니피드)",d:null,dl:"상시채용",type:"계약직 6개월",fit:2,src:"공식 목록",loc:"서울 마포",
- desc:"콘텐츠 플랫폼 운영, 기획부터 배포·성과 측정까지 주도. 콘텐츠 핏은 강하나 계약직 6개월·경력무관이라 급이 맞지 않음.",
- caution:"공식 미확인 — 공식 목록에는 존재, 상세 미확인.",
- url:"https://corp.banksalad.com/jobs/"},
-/* 보험 */
-{c:"insurance",co:"한화생명",t:"Media&Marketing실 디지털 채널 및 콘텐츠 담당 (대리~과장급)",d:"2026-12-11T15:00",dl:"12/11 (금) 15:00 마감",type:"정규직 혹은 계약직 (미러 표기)",fit:5,src:"미러",loc:"서울 영등포 63빌딩",
- desc:"PLUS 브랜드 인스타그램·유튜브 채널 전략, 콘텐츠 Pillar·월간 캘린더, 디지털 캠페인, 인플루언서 콘텐츠 기획. 퍼포먼스·콘텐츠·인플루언서 경력과 직접 맞음. 총 경력 5년+, 직무 3년+.",
- caution:"12/11 15:00 마감 — 이 페이지 기준으로는 이미 닫혔을 가능성이 큼. NOGO였던 GA운영전략·글로벌인재와 다른 직무.",
- url:"https://www.jobkorea.co.kr/Recruit/GI_Read/50456409"},
-{c:"insurance",co:"한화생명",t:"Media&Marketing실 PLUS 미디어 콘텐츠 마케터",d:"2026-12-11T15:00",dl:"12/11 (금) 15:00 마감",type:"정규직 (미러 표기)",fit:4,src:"미러",loc:"서울 영등포 63빌딩",
- desc:"PLUS TV 금융·경제 콘텐츠 기획, 전문가·인플루언서 섭외·파트너십, 유튜브·SNS·뉴스레터 확산. 경력 8년+ 필수.",
- caution:"12/11 15:00 마감 — 이미 닫혔을 가능성 큼.",
- url:"https://gridresume.com/hiring-analysis/hanwha-life/media-marketing-plus-media-content-marketer"},
-{c:"insurance",co:"AIA생명",t:"Product Marketing Professional",d:null,dl:"채용 시 마감",type:"경력직 (정규직 여부 미확인)",fit:2,src:"미러",loc:"서울 추정",
- desc:"상품 마케팅 전략·Go-to-Market·신상품 출시, 세그먼트별 콘텐츠·캠페인. PC Off·Family Day·자녀 교육비 등 워라밸 문구는 스캔 중 최구체.",
- caution:"공식 미확인 — 미러 출처. 유관 경력 10년+, 보험사 대면 채널 경험, 비즈니스 영어 필수 — 진입 장벽 높음.",
- url:"https://career.rememberapp.co.kr/job/posting/356256"},
-{c:"insurance",co:"캐롯손해보험",t:"세일즈 마케팅 분석 및 전략기획 (IMC전략팀)",d:null,dl:"2025-10-01 흡수합병",type:"경력직 (미러 표기)",fit:3,src:"미러",loc:"서울 중구 을지로",closed:true,
- desc:"온라인 채널 세일즈·상품 마케팅 전략, 퍼널 데이터 기반 효율 분석. 직무 핏은 직접적이나 실체가 불분명.",
- caution:"마감 추정 — 2025-10-01 한화손보에 흡수합병됨, 방치된 구공고로 추정.",
- url:"https://www.wanted.co.kr/wd/247872"},
-{c:"insurance",co:"하나손해보험",t:"2027 신입사원 채용연계형 인턴 (경영지원 / AI·데이터)",d:"2026-12-13",dl:"12/13 (일) 23:59 (미러 기준)",type:"채용연계형 인턴",fit:1,src:"미러",loc:"서울 종로 본사",
- desc:"공식 페이지는 ‘공고 없음’인데 미러에는 마감 임박으로 뜸. 신입 인턴 트랙이라 경력 핏 낮음 — 패스 권고.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요.",
- url:"https://m.catch.co.kr/NCS/RecruitInfoDetails/584570"},
-/* 2026-12-12 스캔 — 신규 게시 4건 */
-{c:"platform",co:"TikTok",t:"Industry Strategy & Operations Manager / Senior Manager (TikTok Shop)",d:null,dl:"마감 미표기",type:"정규직 (Full-time · In-person)",fit:4,src:"공식",loc:"서울",isNew:"신규 게시 12/11",
- desc:"산업 운영 전략 수립과 콘텐츠 생태계·라이브·커머스 채널 협업. 이커머스/콘텐츠 커머스/전략운영 경력 3년+ 요구로 크로스보더 커머스·콘텐츠 운영 경험과 맞음.",
- caution:"한·영 필수.",
- url:"https://lifeattiktok.com/search/7699688382141581621"},
-{c:"platform",co:"TVING",t:"Ad Marketing & Partnership Team Lead",d:null,dl:"마감 미표기",type:"고용형태 미표기",fit:2,src:"피크",loc:"근무지 미표기",isNew:"신규 게시 12/11",
- desc:"광고사업 포지셔닝과 콘텐츠 IP 사업개발 총괄. 콘텐츠·미디어 사업 경험과 맞닿음.",
- caution:"장벽: 총 경력 15년+ 요구.",
- url:"https://pikk.co.kr/job/31717"},
-{c:"platform",co:"TVING",t:"Sales Excellence & Enablement Manager",d:"2027-01-10",dl:"2027-01-10 마감",type:"고용형태 미표기",fit:4,src:"피크",loc:"근무지 미표기",isNew:"신규 게시 12/11",
- desc:"Revenue Strategy & Sales Operation — KPI·OKR 관리, CRM, 매출 전망. 성과 측정·CRM 운영 경험과 직접 맞음. 유관 경력 4년+.",
- url:"https://pikk.co.kr/job/31720"},
-{c:"platform",co:"티맵모빌리티",t:"광고 사업 리더",d:"2026-12-31",dl:"12/31 마감",type:"정규직",fit:3,src:"피크",loc:"근무지 미표기",isNew:"신규 게시 12/11",
- desc:"광고 영업 전략과 신규 광고 상품 기획 총괄, 경영진 보고. 광고 사업·상품 기획 경험과 맞닿음.",
- caution:"장벽: 광고 영업 10년+ 및 팀 리딩 3년+ 요구.",
- url:"https://pikk.co.kr/job/31705"},
-/* 2026-12-12 스캔 — 누락 발견 5건 */
-{c:"platform",co:"TikTok Shop",t:"Seller Growth Strategy Operations Manager",d:null,dl:"마감 미기재",type:"정규직 (Full-time · In-person)",fit:5,src:"공식",loc:"서울",isNew:"신규 발견",
- desc:"해외 이커머스 머천트 유치·성장, 모집 캠페인·디지털 마케팅·커뮤니티 운영. 크로스보더 셀러 운영과 인플루언서·커뮤니티 마케팅 경험이 그대로 맞는 자리. 이커머스 3년+. 공식 페이지 열림 확인됨.",
- caution:"영어 요구.",
- url:"https://lifeattiktok.com/search/7711732257236683061"},
-{c:"finance",co:"핀다",t:"퍼포먼스 마케터",d:"2026-12-12",dl:"12/12 (오늘) 마감",type:"정규직",fit:5,src:"미러",loc:"근무지 미표기",isNew:"신규 발견",
- desc:"퍼포먼스 마케팅 본업과 직접 일치하는 포지션. 경력 3년+. 기존 Growth 마케터 공고와 별개 포지션.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요. 마감일이 오늘이라 지원 여부 즉시 결정 필요.",
- url:"https://www.jobkorea.co.kr/Recruit/GI_Read/50352497"},
-{c:"finance",co:"핀다",t:"Strategic BD Manager",d:"2026-12-31",dl:"12/31 마감",type:"고용형태 미확인",fit:2,src:"미러",loc:"근무지 미표기",isNew:"신규 발견",
- desc:"금융사 대상 사업 기회 발굴·제안·협상. 경력 8년+.",
- caution:"공식 미확인 — 미러 출처, 공식 페이지 재확인 필요. 장벽: 여신 BD 경험과 금융 네트워크 요구.",
- url:"http://zighang.com/recruitment/8bf6ba2a-f100-4ea7-a3c5-8b02bbc31898"},
-{c:"finance",co:"뱅크샐러드",t:"Head of Business (사업총괄)",d:null,dl:"상시채용",type:"정규직",fit:3,src:"집계",loc:"근무지 미표기",isNew:"신규 발견",
- desc:"전 도메인 사업 포트폴리오 총괄과 전사 사업 전략 수립. 사업 총괄·전략 타깃과 맞닿음. 경력 15년+.",
- caution:"공식 미확인 — 공식 목록에는 존재, 상세 미확인. 장벽: 경력 15년+ 및 금융 대형 딜 경험 요구.",
- url:"https://finhire-korea.vercel.app/jobs/32"},
-{c:"finance",co:"카카오페이",t:"[계약직] 사업 기획 및 제휴 담당자 (혜택 결제 서비스)",d:null,dl:"채용 시 마감",type:"계약직 1년",fit:3,src:"피크",loc:"근무지 미표기",isNew:"신규 발견",
- desc:"혜택 결제 서비스 사업 기획 및 제휴 담당. 기존 페이카드/내 카드 머니 연결 건과 별개 포지션.",
- caution:"1년 계약직.",
- url:"https://pikk.co.kr/rolling-job/671"},
-/* 2026-12-13 스캔 — 신규 6건 */
-{c:"platform",co:"Meta",t:"Global Solutions Partner",d:"2027-01-26",dl:"2027-01-26 마감 (미러 표기)",type:"정규직 (Full-time)",fit:3,src:"미러",loc:"서울",isNew:"신규 12/13",
- desc:"대형 광고주·에이전시 전략 로드맵, 미디어/측정 전략. 2026-12-12 게시.",
- caution:"공식 미확인 — 미러 출처, 공식 재확인 필요. 장벽: consultative sales 성격 강함, 경력 7년+, 영어·한국어 고급 필수.",
- url:"https://kr.findjob24h.com/en/global-solutions-partner-job292844"},
-{c:"platform",co:"Meta",t:"Creative Strategist, Korea (Creative Shop)",d:"2027-01-27",dl:"2027-01-27 마감 (미러 표기)",type:"정규직 (Full-time)",fit:4,src:"미러",loc:"서울",isNew:"신규 12/13",
- desc:"광고 크리에이티브 전략. Retail·Marketplace·e-Commerce·Cross-Border 경험 우대라 크로스보더 커머스·콘텐츠 경험과 맞음.",
- caution:"공식 미확인 — 미러 출처, 공식 재확인 필요. 장벽: 경력 5년+, 영어·한국어 고급 필수.",
- url:"https://kr.findjob24h.com/en/creative-strategist-korea-job295269"},
-{c:"platform",co:"TikTok Shop",t:"Senior Category Manager",d:null,dl:"마감 미기재 · 공식 페이지 열림 확인 12/13",type:"고용형태 미기재",fit:4,src:"공식",loc:"한국",isNew:"신규 12/13",
- desc:"카테고리 전략·로드맵, 파트너 영입·온보딩, 콘텐츠 협업. 크로스보더 셀러 운영·파트너십 경험과 맞음. 공식 페이지 열림 확인 2026-12-13.",
- caution:"고용형태·마감 공식 페이지 미기재. 장벽: 영어·한국어 유창 필수.",
- url:"https://lifeattiktok.com/search/7677877095113132341"},
-{c:"finance",co:"뱅크샐러드",t:"[최초채용] 제휴 마케터 (Partnership Marketer)",d:null,dl:"채용 시 마감",type:"정규직",fit:4,src:"미러",loc:"근무지 미표기",isNew:"신규 12/13",
- desc:"제휴 채널·수익배분 구조 설계, CEO 직속 마케팅팀. 퍼포먼스 마케팅 경험 우대. 경력 5년+, 2026-11-28 게시.",
- caution:"공식 미확인 — 미러 출처, 공식 재확인 필요.",
- url:"https://zighang.com/recruitment/72011c41-6cc9-476f-93da-7266a085445e"},
-{c:"platform",co:"TVING",t:"IP & Brand Partnership Manager 경력채용",d:"2027-01-10",dl:"2027-01-10 마감",type:"고용형태 미기재",fit:4,src:"피크",loc:"근무지 미표기",isNew:"신규 12/13",
- desc:"콘텐츠 IP·팬덤 신규 사업, 브랜드 솔루션·수익모델, 파트너십 협상 총괄. 경력 5년+, 2026-12-11 게시.",
- url:"https://pikk.co.kr/job/31716"},
-{c:"platform",co:"JTBC",t:"전략팀 경력채용",d:"2026-12-14",dl:"12/14 마감",type:"정규직",fit:4,src:"피크",loc:"근무지 미표기",isNew:"신규 12/13",
- desc:"중장기 경영전략·연간 사업계획, 콘텐츠 포트폴리오·수익성 분석, 경영진 의사결정 지원. 사업전략 타깃과 직접 맞음. 경력 4~10년, 2026-11-25 게시.",
- caution:"마감이 2026-12-14로 임박 — 지원 여부 즉시 결정 필요.",
- url:"https://pikk.co.kr/job/31467"},
-/* 2026-12-13 미러 검증 — 누락 추가 5건 */
-{c:"finance",co:"애드커넥스",t:"브랜드 전략팀 팀장",d:null,dl:"2025-09-25 마감 기록",type:"고용형태 미확인",fit:3,src:"미러",loc:"근무지 미표기",closed:true,isNew:"누락 추가",
- desc:"브랜드 전략팀 팀장 포지션. 경력 10년+ 요구.",
- caution:"마감 추정 — 2025-09-25 마감 기록, 상시 표기는 stale 미러 추정.",
- url:"https://www.wanted.co.kr/wd/305863"},
-{c:"platform",co:"Meta",t:"Client Partner, Korea",d:null,dl:"미러 마감 표기 2026-11-10 추정",type:"고용형태 미확인",fit:3,src:"미러",loc:"한국",isNew:"누락 추가",
- desc:"앱·게이밍·이커머스 세일즈·마케팅 경력 5년+, 한국어·영어 유창 요구.",
- caution:"미러 출처 · 공식 미확인 — 미러 마감 표기는 2026-11-10으로 추정되나 최신 미러가 있어 마감 단정 불가.",
- url:null},
-{c:"finance",co:"핀다",t:"브랜드 마케팅 팀 리드",d:"2026-12-24",dl:"12/24 채용시 마감 표기 (미러)",type:"정규직",fit:4,src:"미러",loc:"근무지 미표기",isNew:"누락 추가",
- desc:"브랜드 마케팅 팀 리드 포지션. 브랜딩·마케팅 경력 8년+ 요구.",
- caution:"미러 출처 · 공식 미확인 — 미러 마감 2026-12-24, 채용시 마감 표기.",
- url:null},
-{c:"finance",co:"토스뱅크",t:"Brand Marketer",d:null,dl:"상시 표기 (미러 게시 2024-02-02)",type:"고용형태 미확인",fit:3,src:"미러",loc:"근무지 미표기",isNew:"누락 추가",
- desc:"브랜드 마케터 포지션.",
- caution:"미러 출처 · 공식 미확인 — 상시 표기이나 미러 게시일이 2024-02-02로 유효성 의심.",
- url:null},
-{c:"finance",co:"카카오뱅크",t:"서비스 기획자 - 신사업",d:null,dl:"마감 표기 충돌",type:"정규직",fit:4,src:"미러",loc:"근무지 미표기",isNew:"누락 추가",
- desc:"신사업 서비스 기획 포지션. 모바일 서비스 기획 경력 5년+ 요구.",
- caution:"미러 출처 · 공식 미확인 — 마감 표기 충돌 (2026-11-26 마감 vs 2026-12-31).",
- url:null}
-];
-/* 라이나는 보험 카테고리로 이동 */
-JOBS.forEach(function(j){ if(j.cat2){ j.c=j.cat2; } });
-
-var PICKS=[
- {rank:"1순위 · 플랫폼",co:"TikTok",t:"Creator Growth & Operations Manager",p:"JD 핏 분석 1위. 인플루언서·커뮤니티 마케팅과 TikTok Shop 운영이 그대로 맞는 자리.",tags:["서울 온사이트","영어 요구 없음"],url:"https://www.themuse.com/jobs/tiktok/creator-growth-and-operations-manager-tiktok-commerce"},
- {rank:"2순위 · 금융",co:"핀다",t:"Growth 마케터",p:"CRM 총괄 + Meta·Google 직접 운영. 정규직에 워라밸 문구까지 가장 충실. 12/24 마감.",tags:["정규직","12/24 마감"],url:"https://www.wanted.co.kr/wd/310443"},
- {rank:"3순위 · 금융",co:"토스뱅크",t:"Strategy Development Manager",p:"mini-CSO 역할. CEO 스태프·사업전략 타깃과 정확히 일치하는 상시채용.",tags:["정규직","상시채용"],url:"https://www.wanted.co.kr/wd/363117"},
- {rank:"4순위 · 보험",co:"라이나생명",t:"경영 전략 기획 담당자",p:"전사 전략 + 신사업 실행 리딩. 보험권에서 타깃과 가장 직접 맞는 정규직.",tags:["정규직","마감 추정"],url:"https://m.catch.co.kr/controls/recruitDetail/440604"},
- {rank:"5순위 · 기후솔루션",co:"SFOC",t:"Korea Communications (Digital Marketing)",p:"Meta/Google Ads 직접 운영 우대. 현업 실무 핏 최강, 단 1년 계약직 시작.",tags:["계약직 → 전환 검토","마감일 미기재"],url:"https://job-boards.anz.greenhouse.io/forourclimate/jobs/4004599201"}
-];
-
-function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
-function stars(n){var s="";for(var i=0;i<n;i++)s+="★";return s;}
-function ddayInfo(j){
-  if(j.closed) return {label:"마감 추정",sub:j.dl,cls:"",days:9998,expired:true};
-  if(!j.d) return {label:"상시",sub:j.dl,cls:"open",days:9999,expired:false};
-  var end=new Date((j.d.length>10?j.d+":00":j.d+"T23:59:59")+"+09:00");
-  var now=new Date();
-  var kstToday=new Date(now.getTime()+9*3600000);
-  var todayUTC=Date.UTC(kstToday.getUTCFullYear(),kstToday.getUTCMonth(),kstToday.getUTCDate());
-  var dl=j.d.slice(0,10).split("-");
-  var days=Math.round((Date.UTC(+dl[0],+dl[1]-1,+dl[2])-todayUTC)/86400000);
-  if(end<now) return {label:"마감",sub:j.dl,cls:"",days:days,expired:true};
-  if(days<=1) return {label:"D-"+Math.max(days,0),sub:j.dl,cls:"urgent",days:days,expired:false};
-  if(days<=7) return {label:"D-"+days,sub:j.dl,cls:"soon",days:days,expired:false};
-  return {label:"D-"+days,sub:j.dl,cls:"open",days:days,expired:false};
+const jobs = [["NAVER WEBTOON","FR Platform Growth Manager","정규직","분당","2026-12-13T23:59:00+09:00","12/13","공식 공고·지원 버튼 D-DAY 재확인","https://recruit.webtoonscorp.com/rcrt/view.do?annoId=30005727"],["CJ ENM","플랫폼 전략기획","정규직","서울 상암","2026-12-13T23:00:00+09:00","12/13","공식 공고·지원 버튼 D-DAY 재확인","https://recruit.cj.net/recruit/ko/recruit/recruit/bestDetail.fo?direct=N&zz_jo_num=J20261125040650"],["TikTok","Commerce Campaign Manager · A53482B","정규직","서울",null,"12/8","공식 Apply 확인 · 폼 내부 미확인","https://lifeattiktok.com/search/7698565338464307461"],["TikTok","Commerce Seller Growth Strategy Operations Manager · A134275","정규직","서울",null,"12/6","공식 Apply 확인 · 폼 내부 미확인","https://lifeattiktok.com/search/7711732257236683061"],["Amazon","Strategic Account Manager · Global Selling Korea SAS-Pro","Full-time · 무기계약 미확인","서울",null,"12/12","공식 검색 목록·Full Time 재확인","https://www.amazon.jobs/en/jobs/10610023/strategic-account-manager-amazon-global-selling-korea-kr-ags-sas-pro"],["NAVER","N배송 사업 정책/전략 기획 (#7)","정규직","상세 확인 필요","2026-12-31T10:00:00+09:00","12/6","공식 모집 확인 기록","https://recruit.navercorp.com/rcrt/view.do?annoId=30005740"],["NAVER WEBTOON","글로벌 서비스 PM","정규직","성남 분당","2027-01-03T23:59:00+09:00","12/11","공식 목록·회사 채용 미러 Apply 확인","https://recruit.navercorp.com/rcrt/view.do?annoId=30005798"],["토스","Strategy Manager (Ads)","정규직","서울 · 상세 미표기",null,"12/11","공식 목록·지원 입력 양식 확인","https://toss.im/career/job-detail?job_id=8204580003"],["채널톡","신사업 CRM Growth Lead","정규직","서울 강남",null,"12/11","공식 지원 버튼·폼 필드 검색 노출","https://channel.io/kr/careers/2df94d0e-31c4-4d62-b277-96aa8e26aa17"],["Google","Account Manager, LCS Commerce","고용형태 미확인","서울",null,"12/12","공식 페이지 Job not found · 모집 종료로 분류","https://www.google.com/about/careers/applications/jobs/results/84971440033407686-account-manager-large-customer-sales-commerce"],["Fever","Senior Market Strategy and Partnerships Manager","무기한 Full-time","서울 · Remote friendly",null,"12/6","공식 공고·지원 페이지 확인","https://careers.feverup.com/jobs/4972155101/senior-market-strategy-and-partnerships-manager/"],["Hypebeast","Brand Partnerships Manager","Full-time · 무기계약 미확인","서울 On-site",null,"12/7","공식 채용목록·지원 폼 확인","https://jobs.lever.co/hypebeast/44e99b2a-1c8a-4c3b-b078-95dac074a23d"],["Pattern","Partnership Manager","Full-time · 무기계약 미확인","한국 · Remote/On-site 병기",null,"12/7","공식 채용목록·지원 폼 확인","https://jobs.lever.co/pattern/4a17be20-0c8a-4760-bad0-954007549e8d"],["TikTok","Commerce Agency Partnership & Growth Manager · A76963","정규직","서울",null,"12/8","공식 목록·Apply 확인 · 폼 내부 미확인","https://lifeattiktok.com/search/7698566044654405941"],["TikTok","Shop K-Beauty Brand Acquisition & Operations Manager (European Market)","정규직","서울",null,"12/9","공식 목록·Apply 확인 · 폼 내부 미확인","https://lifeattiktok.com/search/7696841001195882757"],["TikTok","광고 크리에이티브 제품 운영 · A259326","정규직","서울",null,"12/10","공식 JD·Apply URL 확인 · 폼 내부 미확인","https://lifeattiktok.com/search/7621823977641412869"],["기후솔루션","Korea Communications (Digital Marketing)","계약직 · 1년","서울",null,"12/10","공식 목록·지원 폼 확인 · 1년 연장 가능, 2년 후 정규직 전환 검토","https://job-boards.anz.greenhouse.io/forourclimate/jobs/4004599201"],["기후솔루션","Individual Giving Team","계약직 · 1년","서울",null,"12/10","공식 목록·지원 폼 확인 · 1년 연장 가능, 2년 후 정규직 전환 검토","https://job-boards.anz.greenhouse.io/forourclimate/jobs/4009631201"],["기후솔루션","Strategy Team","계약직 · 1년","서울",null,"12/10","공식 목록·지원 폼 확인 · 1년 연장 가능, 2년 후 정규직 전환 검토","https://job-boards.anz.greenhouse.io/forourclimate/jobs/4004614201"],["NAVER WEBTOON","TW WEBTOON Lead (경력)","정규직","분당 정자동","2026-12-27T23:59:00+09:00","12/12","공식 공고·지원 기간·정규직 확인","https://recruit.navercorp.com/rcrt/view.do?annoId=30005785"],["YouTube","Strategic Partnerships Manager, Product Partnerships","고용형태 미확인","서울",null,"12/12","공식 JD·Apply 버튼 확인","https://www.google.com/about/careers/applications/jobs/results/138732638746616518-strategic-partnerships-manager-youtube-product-partnerships-english-korean"],["TikTok","Creator Growth & Operations Manager · A10344","정규직","서울",null,"12/13","공식 JD·Regular·Apply 재확인","https://lifeattiktok.com/search/7696073707401169157"],["TikTok","GTM Operations Manager, LIVE · A50976","정규직","서울",null,"12/12","공식 JD·Regular·Apply 확인","https://lifeattiktok.com/search/7283064988008433976"],["Amazon","Account Executive, New Seller Recruiting · AU Marketplace · 10599628","Full-time · 무기계약 미확인","서울",null,"12/12","공식 공고·Apply·Full Time 확인","https://www.amazon.jobs/en/jobs/10599628/account-executive-new-seller-recruiting-kr-global-expansion-au-marketplace"],["Amazon","Account Executive for Japan, New Seller Recruiting · 10611076","Full-time · 무기계약 미확인","서울",null,"12/12","공식 공고·Apply·Full Time 확인","https://www.amazon.jobs/en/jobs/10611076/account-executive-for-japan-new-seller-recruiting-team"],["TikTok","TTS/Open Loop Industry Ops Manager, Korea Market","정규직","서울",null,"12/13","공식 JD·Regular·Apply 확인","https://lifeattiktok.com/search/7698282279646628149"],["TikTok","Client Solutions Manager, Tech·Media·Services · A222909A","정규직","서울",null,"12/13","공식 JD·Regular·Apply 확인","https://lifeattiktok.com/search/7652250420467763461"],["TikTok","Senior Category Manager – TikTok Shop","정규직","서울",null,"12/13","공식 공고·지원 버튼 확인 · 폼 내부 미확인","https://lifeattiktok.com/search/7677877095113132341"],["TikTok","Industry Strategy & Operations Manager/Senior Manager – TikTok Shop","정규직","서울",null,"12/13","공식 공고·지원 버튼 확인 · 폼 내부 미확인","https://lifeattiktok.com/search/7699688382141581621"]];
+const $ = id => document.getElementById(id);
+const esc = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const end = job => job[4] ? Date.parse(job[4]) : Infinity;
+const closed = job => job[6].includes("모집 종료");
+const expired = job => closed(job) || end(job) < Date.now();
+const urgent = job => !expired(job) && end(job) <= Date.now() + 7 * 86400000;
+const regular = job => job[2].startsWith("정규직");
+const category = job => job[0] === "기후솔루션" ? "sfoc" : job[0] === "토스" ? "finance" : "platform";
+const dateFormat = new Intl.DateTimeFormat("ko-KR", {timeZone:"Asia/Seoul", dateStyle:"medium", timeStyle:"short"});
+function card(job, compact = false) {
+  const [company,title,type,location,deadline,check,scope,url] = job;
+  const status = closed(job) ? "공식 모집 종료 · " : expired(job) ? "기록된 마감 경과 · " : "";
+  const date = deadline ? dateFormat.format(new Date(deadline)) + " KST" : "마감 미표기";
+  return '<article class="' + (compact ? 'pick' : 'job') + (expired(job) ? ' expired' : '') + '">'
+    + '<div class="dday"><b>' + esc(status + date) + '</b></div>'
+    + '<div><span class="co">' + esc(company) + '</span><h3>' + esc(title) + '</h3>'
+    + '<p class="desc">' + esc(type + " · " + location) + '</p><p class="desc">' + esc("2026/" + check + " 확인 · " + scope) + '</p></div>'
+    + '<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">공식 공고</a></article>';
 }
-
-document.getElementById("picks").innerHTML=PICKS.map(function(p){
-  return '<a class="pick" href="'+esc(p.url)+'" target="_blank" rel="noopener">'
-    +'<span class="rank">'+esc(p.rank)+'</span><h3>'+esc(p.t)+'</h3>'
-    +'<span class="co">'+esc(p.co)+'</span><p>'+esc(p.p)+'</p>'
-    +'<div class="meta">'+p.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>';}).join("")+'</div></a>';
-}).join("");
-
-var state={f:"all",q:"",sort:"fit"};
-function matches(j){
-  var d=ddayInfo(j);
-  if(state.f==="urgent" && !(!d.expired&&d.days>=0&&d.days<=7)) return false;
-  if(state.f==="regular" && j.type.indexOf("정규직")!==0) return false;
-  if(["platform","finance","insurance","sfoc"].indexOf(state.f)>=0 && j.c!==state.f) return false;
-  if(state.q){
-    var hay=(j.co+" "+j.t+" "+j.desc+" "+j.type+" "+j.loc).toLowerCase();
-    if(hay.indexOf(state.q.toLowerCase())<0) return false;
-  }
-  return true;
+let filter = "all";
+function render() {
+  const query = $("q").value.trim().toLowerCase();
+  const list = jobs.filter(job => (job[0] + " " + job[1]).toLowerCase().includes(query)
+    && (filter === "all" || filter === category(job) || filter === "urgent" && urgent(job) || filter === "regular" && regular(job)));
+  list.sort((a,b) => Number(expired(a)) - Number(expired(b)) || ($("sort").value === "deadline" ? end(a) - end(b) : Number(b[5].split("/")[1]) - Number(a[5].split("/")[1])));
+  $("count").textContent = list.length + "건 표시 중 · 전체 " + jobs.length + "건";
+  $("jobs").innerHTML = list.map(job => card(job)).join("") || '<div class="empty">조건에 맞는 공고가 없습니다.</div>';
+  const upcoming = jobs.filter(urgent).sort((a,b) => end(a) - end(b)).slice(0,3);
+  const recent = jobs.filter(job => job[4] && end(job) < Date.now()).sort((a,b) => end(b) - end(a)).slice(0,2);
+  $("picks").innerHTML = [...upcoming,...recent].map(job => card(job,true)).join("") || "<p>표시할 마감 일정이 없습니다.</p>";
+  $("st-total").textContent = jobs.length + "건";
+  $("st-urgent").textContent = jobs.filter(urgent).length + "건";
+  $("st-regular").textContent = jobs.filter(regular).length + "건";
 }
-function render(){
-  var list=JOBS.filter(matches);
-  list.sort(function(a,b){
-    var da=ddayInfo(a),db=ddayInfo(b);
-    if(da.expired!==db.expired) return da.expired?1:-1;
-    if(state.sort==="deadline") return da.days-db.days || b.fit-a.fit;
-    return b.fit-a.fit || da.days-db.days;
-  });
-  document.getElementById("count").textContent=list.length+"건 표시 중 · 전체 "+JOBS.length+"건";
-  var box=document.getElementById("jobs");
-  if(!list.length){box.innerHTML='<div class="empty">조건에 맞는 공고가 없습니다. 필터나 검색어를 바꿔보세요.</div>';return;}
-  box.innerHTML=list.map(function(j){
-    var d=ddayInfo(j);
-    var catName={platform:"플랫폼",finance:"금융·핀테크",insurance:"보험",sfoc:"기후솔루션"}[j.c];
-    var go=j.url?'<a class="go" href="'+esc(j.url)+'" target="_blank" rel="noopener">공고 보기 →</a>'
-                 :'<span class="go none">링크 미확보</span>';
-    return '<article class="job'+(d.expired?" expired":"")+'">'
-      +'<div class="dday '+d.cls+'"><b>'+esc(d.label)+'</b><span>'+esc(d.sub)+'</span></div>'
-      +'<div><span class="co">'+esc(j.co)+' · '+esc(catName)+'</span>'
-      +'<h3>'+esc(j.t)+'</h3><p class="desc">'+esc(j.desc)+'</p>'
-      +(j.caution?'<p class="caution">⚠ '+esc(j.caution)+'</p>':"")
-      +'<div class="tags">'+(j.closed?'<span class="tag closed">마감 추정</span>':"")+(j.isNew?'<span class="tag new">'+esc(j.isNew)+'</span>':"")
-      +'<span class="tag fit">핏 '+stars(j.fit)+'</span>'
-      +'<span class="tag">'+esc(j.type)+'</span><span class="tag">'+esc(j.loc)+'</span>'
-      +'<span class="tag'+(j.src.indexOf("미러")>=0?" mirror":"")+'">'+(j.src==="미러"?"미러 출처 · 공식 미확인":esc(j.src)+' 출처')+'</span></div></div>'
-      +go+'</article>';
-  }).join("");
-}
-document.getElementById("chips").addEventListener("click",function(e){
-  var btn=e.target.closest(".chip"); if(!btn)return;
-  state.f=btn.getAttribute("data-f");
-  var chips=document.querySelectorAll(".chip");
-  for(var i=0;i<chips.length;i++) chips[i].setAttribute("aria-pressed",chips[i]===btn?"true":"false");
+$("chips").addEventListener("click", event => {
+  const button = event.target.closest(".chip");
+  if (!button) return;
+  filter = button.dataset.f;
+  document.querySelectorAll(".chip").forEach(chip => chip.setAttribute("aria-pressed", String(chip === button)));
   render();
 });
-document.getElementById("q").addEventListener("input",function(e){state.q=e.target.value.trim();render();});
-document.getElementById("sort").addEventListener("change",function(e){state.sort=e.target.value;render();});
-
-document.getElementById("st-total").textContent=JOBS.length+"건";
-document.getElementById("st-urgent").textContent=JOBS.filter(function(j){var d=ddayInfo(j);return !d.expired&&d.days>=0&&d.days<=7;}).length+"건";
-document.getElementById("st-regular").textContent=JOBS.filter(function(j){return j.type.indexOf("정규직")===0;}).length+"건";
-document.getElementById("st-top").textContent=JOBS.filter(function(j){return j.fit===5;}).length+"건";
+$("q").addEventListener("input", render);
+$("sort").addEventListener("change", render);
 render();
 </script>
 </body>
